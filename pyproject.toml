@@ -2,6 +2,8 @@
 name = "razzy-rabbit"
 version = "0.1.0"
 description = "Simulation-in-the-loop design of field robots"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dependencies = [
     "numpy",
