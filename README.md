@@ -95,3 +95,7 @@ sim/cpp/build/batch_rollout sim/generated/mars_yard-s0/scene.xml 128 32 1000
 ```
 
 Internals: [sim/README.md](sim/README.md).
+
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE).
